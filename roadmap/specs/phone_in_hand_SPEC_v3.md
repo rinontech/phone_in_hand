@@ -203,5 +203,5 @@ PC版VRChatで遊んでいる最中に、HMDを外さずに手元の実機スマ
 ## 10. リポジトリと識別子
 
 - プロジェクト名：`phone_in_hand`
-- リポジトリ：https://github.com/rinfromniigata/phone_in_hand
+- リポジトリ：https://github.com/rinontech/phone_in_hand
 - 識別子：`com.rinontech.phone-in-hand`（PCアプリ）。Androidのパッケージ名はハイフンを使えないため`com.rinontech.phoneinhand`

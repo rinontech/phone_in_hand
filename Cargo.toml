@@ -7,7 +7,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.90"
 license = "Apache-2.0"
-repository = "https://github.com/rinfromniigata/phone_in_hand"
+repository = "https://github.com/rinontech/phone_in_hand"
 
 [workspace.dependencies]
 pih_core = { path = "crates/pih_core" }

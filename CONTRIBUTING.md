@@ -21,7 +21,7 @@ Tauriの前提条件の詳細は、[Tauriの公式ドキュメント](https://v2
 ## セットアップ
 
 ```powershell
-git clone https://github.com/rinfromniigata/phone_in_hand.git
+git clone https://github.com/rinontech/phone_in_hand.git
 cd phone_in_hand
 bun install
 ```
